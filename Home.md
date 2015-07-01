@@ -24,3 +24,5 @@ If you like to contribute to the project, please notice the following:
  * ```maven```: Regularly pulls from the development branch. Maven metadata for plugins which contribute to the nightly builds is added here.
 
 * Please use Feature branches. Create a new branch for each feature and each bug fix and, when deemed mature, create a pull request to the development branch.
+
+* ```.project``` and ```.classpath``` files as well as ```.settings``` folders have to be uploaded as well since they provide vital information for importing and building plugins.
