@@ -25,4 +25,6 @@ If you like to contribute to the project, please notice the following:
 
 * Please use Feature branches. Create a new branch for each feature and each bug fix and, when deemed mature, create a pull request to the development branch.
 
+* It is generally recommended to regularly merge the ```development``` branch into your feature branches. This can prevent a lot of conflicts and thus frustration once you decide to merge your feature branch into ```development```.
+
 * ```.project``` and ```.classpath``` files as well as ```.settings``` folders have to be uploaded as well since they provide vital information for importing and building plugins.
