@@ -1,5 +1,3 @@
-# Contributing
-
 Follow the steps in the Readme file to check out the plugin code.
 
 If you like to contribute to the project, please notice the following:
