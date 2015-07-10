@@ -1,9 +1,17 @@
 
-# Installing
+# Installation
 
-... will be available once the NetIDE update site is online
+## ...using the Eclipse Marketplace
+1. Open your Eclipse installation and navigate to ```Help->Eclipse Marketplace...``` in the Menubar. 
+2. Search for ```NetIDE```, click ```Install``` and follow the instructions. After restarting Eclipse, NetIDE is ready to run.
 
-# Building
+## ...using the Update Site
+1. Open your Eclipse installation and navigate to ```Help->Install New Software...```. 
+2. Enter ```http://updatesite.netide.eu/stable``` for a stable installation or ```http://updatesite.netide.eu/nightly``` for nightly builds.
+3. Select ```NetIDE``` click ```Next``` and follow the instructions. After restarting Eclipse, NetIDE is ready to run.
+
+
+## ...by building from source
 
 Check out the ```maven``` branch, navigate to the folder ```releng/eu.netide.parent``` and type ```mvn package```. The build process can take some time.
 
