@@ -43,7 +43,7 @@ You can switch between the mininet prompt and controller output with the second-
 
 You find additional options in the ```Misc``` tab. You can choose to keep the VM running after ending Mininet and to reprovision a VM after the first start.
 
-## More Features
+## Preferences
 
 NetIDE has a preference view which you can open via ```Window->Preferences``` in the Menubar.
 
