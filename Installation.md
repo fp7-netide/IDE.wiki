@@ -1,14 +1,22 @@
-## ...using the Eclipse Marketplace
+## Prerequisites
+
+In order to use NetIDE properly, you need to have an installation of *Vagrant* (>v1.6), *Virtualbox*, and *SSH* on your machine. Windows users, make sure that the Vagrant and the SSH executable are referenced in your PATH variable.
+
+NetIDE works on Eclipse Luna (4.4) and Eclipse Mars (4.5)
+
+## Installation
+
+### ...using the Eclipse Marketplace
 1. Open your Eclipse installation and navigate to ```Help->Eclipse Marketplace...``` in the Menubar. 
 2. Search for ```NetIDE```, click ```Install``` and follow the instructions. After restarting Eclipse, NetIDE is ready to run.
 
-## ...using the Update Site
+### ...using the Update Site
 1. Open your Eclipse installation and navigate to ```Help->Install New Software...```. 
 2. Enter ```http://updatesite.netide.eu/stable``` for a stable installation or ```http://updatesite.netide.eu/nightly``` for nightly builds.
 3. Select ```NetIDE``` click ```Next``` and follow the instructions. After restarting Eclipse, NetIDE is ready to run.
 
 
-## ...by building from source
+### ...by building from source
 
 Check out the ```maven``` branch, navigate to the folder ```releng/eu.netide.parent``` and type ```mvn package```. The build process can take some time.
 
