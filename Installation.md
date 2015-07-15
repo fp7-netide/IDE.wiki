@@ -1,6 +1,6 @@
 ## Prerequisites
 
-In order to use NetIDE properly, you need to have an installation of *Vagrant* (>v1.6), *Virtualbox*, and *SSH* on your machine. Windows users, make sure that the Vagrant and the SSH executable are referenced in your PATH variable.
+In order to use NetIDE properly, you need to have an installation of *[Vagrant](https://www.vagrantup.com/)* (>v1.6), *[VirtualBox](https://www.virtualbox.org/]*, and *SSH* on your machine. Windows users, make sure that the Vagrant and the SSH executable are referenced in your PATH variable.
 
 NetIDE works on Eclipse Luna (4.4) and Eclipse Mars (4.5)
 
