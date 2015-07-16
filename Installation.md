@@ -10,6 +10,10 @@ NetIDE works on Eclipse Luna (4.4) and Eclipse Mars (4.5)
 1. Open your Eclipse installation and navigate to ```Help->Eclipse Marketplace...``` in the Menubar. 
 2. Search for ```NetIDE```, click ```Install``` and follow the instructions. After restarting Eclipse, NetIDE is ready to run.
 
+Alternatively, you can drag the button below into your running Eclipse window.
+
+<a href="http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=2428949" class="drag" title="Drag to your running Eclipse workspace to install NetIDE"><img src="http://marketplace.eclipse.org/sites/all/themes/solstice/_themes/solstice_marketplace/public/images/btn-install.png" alt="Drag to your running Eclipse workspace to install NetIDE" /></a>
+
 ### ...using the Update Site
 1. Open your Eclipse installation and navigate to ```Help->Install New Software...```. 
 2. Enter ```http://updatesite.netide.eu/stable``` for a stable installation or ```http://updatesite.netide.eu/nightly``` for nightly builds.
