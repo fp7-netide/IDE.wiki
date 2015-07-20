@@ -1,3 +1,4 @@
 - [[Installation]]
 - [[Usage]]
 - [[Contributing]]
+- [[Deploying a new Controller backend shim in Eclipse]]
