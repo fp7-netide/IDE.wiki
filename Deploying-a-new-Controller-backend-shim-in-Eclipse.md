@@ -54,6 +54,7 @@ After having developed the script, you have to indicate to Vagrant that it needs
 
 Finally, in order to use the controller in our topologies we have to pay attention to the next file:
 eu.netide.configuration.launcher /src/eu.netide.configuration.launcher/ControllerDeploymentDelegate.xtend.
+
 In this file we have to add the different configurations that we want to use with this new controller framework. As always, the different configurations are the possible combinations between  backends and shims. You can see an example below of a possible combination between Floodligth backend and Ryu shim.
 
     for (c : ne.controllers) {
