@@ -1,4 +1,5 @@
 - [[Installation]]
-- [[Usage]]
-- [[Contributing]]
 - [[Deploying a new Controller backend shim in Eclipse]]
+- [[Usage]]
+- [[Usage of different NetIDE backends and shims in Eclipse]]
+- [[Contributing]]
