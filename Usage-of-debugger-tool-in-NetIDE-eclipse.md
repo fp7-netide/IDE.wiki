@@ -20,9 +20,9 @@ The easiest way to install plug-ins and other software provided by the Linux Too
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/add.png)
 
-3. Enter http://download.eclipse.org/linuxtools/update in the Location: field and "Linux Tools" in the Name: field and click OK. This will add the Linux Tools Project update site to the list of available sites.
+Enter http://download.eclipse.org/linuxtools/update in the Location: field and "Linux Tools" in the Name: field and click OK. This will add the Linux Tools Project update site to the list of available sites.
 
-4. To install all check the corresponding box and click the Next button, following the wizard.
+3. To install all check the corresponding box and click the Next button, following the wizard.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/linux_tools.png)
 
