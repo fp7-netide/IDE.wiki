@@ -11,6 +11,7 @@ To be able to see the pcap file in Eclipse, it is necessary to install Wireshark
 ### Installing Linux Tools Project Content
 
 The easiest way to install plug-ins and other software provided by the Linux Tools Project is to directly download and install plug-ins from the Linux Tools Update Site. This can be done through the Install New Software dialog. To do so, follow these steps:
+
 1. Go to Help > Install New Software... to open the Install dialog. 
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/install_by_help.png)
