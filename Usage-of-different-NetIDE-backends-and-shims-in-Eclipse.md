@@ -10,32 +10,32 @@ Once created and edited a network model, you have to run your NetIDE environment
 
 ## Ryu as a backend
 
-In the case of Ryu as a backend, is necessary to select Ryu as a client controller and the application that has to run over Ryu backend. As it is showed in the following picture, in this example the app for Ryu backend is simple_switch.py. The app must be loaded from your own file storage, doing click on Choose App button.
+In the case of Ryu as a backend, it is necessary to select Ryu as a client controller and the application that has to run over Ryu backend. As it is showed in the following picture, in this example the app for Ryu backend is simple_switch.py. The app must be loaded from your own file storage, doing click on Choose App button.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/Ryu_backend.png)
 
 ## Floodlight as a backend
-In this case, is just necessary to select Floodlight as a client controller, since the different apps to run over Floodlight are selected before building Floodlight controller, so now the app is already selected.
+In this case, it is just necessary to select Floodlight as a client controller, since the different apps to run over Floodlight are selected before building Floodlight controller, so now the app is already selected.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/Floodlight_backend.png)
 
 ## Pyretic as a backend
-In the case of Pyretic as a backend, is necessary to select Pyretic as a client controller and the application that has to run over pyretic backend. In this case the app that we are going to select is mac_learned.py, this app must be loaded from your own file storage, doing click on Choose App button.
+In the case of Pyretic as a backend, it is necessary to select Pyretic as a client controller and the application that has to run over pyretic backend. In this case the app that we are going to select is mac_learned.py, this app must be loaded from your own file storage, doing click on Choose App button.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/Pyretic_backend.png)
 
 ## Ryu as a shim
-In this case, is just necessary to select Ryu as a server controller.
+In this case, it is just necessary to select Ryu as a server controller.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/Ryu_shim.png)
 
 ## POX as a shim
-In this case, is just necessary to select POX as a server controller.
+In this case, it is just necessary to select POX as a server controller.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/POX_shim.png)
 
 ## OpenDaylight as a shim
-In the case of OpenDaylight as a shim, is necessary to select it as a server controller and once the virtual machine has been started, you have to install different bundles in Karaf (ODL), as you can see in the following pictures.
+In the case of OpenDaylight as a shim, it is necessary to select it as a server controller and once the virtual machine has been started, you have to install different bundles in Karaf (ODL), as you can see in the following pictures.
 
 ![](https://github.com/fp7-netide/IDE/blob/development/screenshots/ODL_shim.png)
 
