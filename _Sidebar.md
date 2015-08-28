@@ -2,4 +2,5 @@
 - [[Deploying a new Controller backend shim in Eclipse]]
 - [[Usage]]
 - [[Usage of different NetIDE backends and shims in Eclipse]]
+- [[Usage of debugger tool in NetIDE eclipse]]
 - [[Contributing]]
