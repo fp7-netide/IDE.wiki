@@ -12,8 +12,6 @@ Once created and edited a network model, you have to run your NetIDE environment
 
 In the case of Ryu as a backend, it is necessary to select Ryu as a client controller and the application that has to run over Ryu backend. As it is showed in the following picture, in this example the app for Ryu backend is simple_switch.py. The app must be loaded from your own file storage, doing click on Choose App button.
 
-![Ryu as a backend](C:\Users\A\Documents\NetIDE\images)
-
 ## Floodlight as a backend
 In this case, just it is necessary to select Floodlight as a client controller, since the different apps to run over Floodlight are selected before building Floodlight controller, so now the app is already selected.
 
