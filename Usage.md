@@ -29,7 +29,7 @@ NetIDE provides a graphical editor for the specification of network topologies. 
 4. If you create multiple controllers, assign different ports to them. Otherwise, starting them for simulation will fail.
 5. Connecting two hosts might yield undesirable results during simulation.
 
-## Simulating Apps
+## Deploying and Executing Apps
 
 You can use NetIDE to simulate SDN apps on a Mininet VM. In order to do that, select ```Run->Run Configurations...``` from the menubar.
 
@@ -37,9 +37,13 @@ You can use NetIDE to simulate SDN apps on a Mininet VM. In order to do that, se
 
 Double-Click on NetIDE Controller Deployment to create a new run configuration. As shown in the figure above, you can give the configuration a name, select a topology model and assign controller platforms and apps to each controller in the model. Clicking ```Apply``` saves the configuration, ```Run``` starts the VM with the specified controllers and topology.
 
-Setting up a VM for the first time can take some time. Once it is finished, you can interact with a Mininet prompt.
+You can choose where to deploy the apps by clicking on the ```Target``` tab. Additionally to Vagrant machines, you can use this tab to specify a remote machine on which you can deploy your apps via SSH. Make sure that SSH and SCP are installed on your system and the commands are set in the preferences.
 
-You can switch between the mininet prompt and controller output with the second-to-right button on top of the console view. With the buttons in this view, you can also pin the console output and toggle an automatic switch between the consoles. Once you terminate Mininet by clicking the red square on the Mininet Console, the VM shuts down.
+Setting up a VM  or provisioning a remote machine for the first time can take some time. Once it is finished, the IDE shows one terminal per executed controller as well as a GUI to control the apps at runtime (see image below).
+
+![Runtime Management](images/mgui.png)
+
+The GUI consists of buttons to start, provision, and stop sessions. There are also buttons to create a list of running controllers and tools in the list view below and to query the underlying topology of the server controller. As of now, the topology query only works with ODL server controllers.
 
 You find additional options in the ```Misc``` tab. You can choose to keep the VM running after ending Mininet and to reprovision a VM after the first start.
 
