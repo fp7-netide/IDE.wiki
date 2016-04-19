@@ -22,7 +22,7 @@ Alternatively, you can drag the button below into your running Eclipse window.
 
 ### ...by building from source
 
-Check out the ```maven``` branch, navigate to the folder ```releng/eu.netide.parent``` and type ```mvn package```. The build process can take some time.
+Check out the master branch, navigate to the folder ```releng/eu.netide.parent``` and type ```MAVEN_OPTS="-Xmx1024M" mvn package```. The build process can take some time.
 
 Once it has finished, you'll find the contents of an eclipse update site as a zip file in ```releng/eu.netide.product/target```.
 
