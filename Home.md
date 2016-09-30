@@ -6,3 +6,4 @@ Welcome to the NetIDE wiki!
 5. [[Usage of debugger tool in NetIDE eclipse]]
 2. [[Deploying a new Controller backend shim in Eclipse]]
 6. [[Contributing]]
+7. [[Use SSH Connection]]
